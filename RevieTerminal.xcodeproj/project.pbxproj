@@ -1,0 +1,270 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EE84C8E7B13BEA749667FD0C /* RevieTerminalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062BDA148D894A6E66F584AD /* RevieTerminalApp.swift */; };
+		5758A06DB30C418F1270F3FD /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABE8C08201CFD9C53CD4D19B /* AuthService.swift */; };
+		C4901B54DB23F20F849DB6C4 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63A43BD7553C2FD8FD27AEE /* APIClient.swift */; };
+		30FC41779E77B39EDB460274 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E60CA50C630FED4F2358E781 /* AppConfig.swift */; };
+		82B9F0C17407213EFB3B32E8 /* DemoMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC3BF848C0DDE9FF40F74180 /* DemoMode.swift */; };
+		688C4B08554BBA9A4E083478 /* SSEClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 673B696ED1C9275084EA49D4 /* SSEClient.swift */; };
+		D76981583728A291E595355C /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF1A0C36AABF9CE10D1C3273 /* Keychain.swift */; };
+		B417E2A2C8576538F0FB812B /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7406BFB9EE3298CDBD69E762 /* LoginView.swift */; };
+		30E2373EEF2BC6532310E5BA /* PulseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02EC5E4DA30C6CFF66C2B745 /* PulseView.swift */; };
+		7C2CFA1E227952C96B5BAB2E /* PulseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 169D774E570325BFC8B6EF6B /* PulseViewModel.swift */; };
+		7D876F62409B05B52FDF39E6 /* TokenCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5245C2580D3B7CD87487D456 /* TokenCard.swift */; };
+		4B3703EBB12F38A248887E09 /* APIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30E11EE97A0772E214B3061 /* APIModels.swift */; };
+		43BB46174E3311836916CC39 /* Token.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE5D6F4CE199F1204B21B1E8 /* Token.swift */; };
+		5708467A9A247CD46516957D /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C23C355DAE64FD7A3702E7BE /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F5BF48AA40CAD7891EB709FC /* RevieTerminal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RevieTerminal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		062BDA148D894A6E66F584AD /* RevieTerminalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RevieTerminalApp.swift; path = RevieTerminal/App/RevieTerminalApp.swift; sourceTree = SOURCE_ROOT; };
+		ABE8C08201CFD9C53CD4D19B /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AuthService.swift; path = RevieTerminal/Core/Auth/AuthService.swift; sourceTree = SOURCE_ROOT; };
+		D63A43BD7553C2FD8FD27AEE /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = APIClient.swift; path = RevieTerminal/Core/Networking/APIClient.swift; sourceTree = SOURCE_ROOT; };
+		E60CA50C630FED4F2358E781 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppConfig.swift; path = RevieTerminal/Core/Networking/AppConfig.swift; sourceTree = SOURCE_ROOT; };
+		AC3BF848C0DDE9FF40F74180 /* DemoMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DemoMode.swift; path = RevieTerminal/Core/Networking/DemoMode.swift; sourceTree = SOURCE_ROOT; };
+		673B696ED1C9275084EA49D4 /* SSEClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SSEClient.swift; path = RevieTerminal/Core/Networking/SSEClient.swift; sourceTree = SOURCE_ROOT; };
+		EF1A0C36AABF9CE10D1C3273 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Keychain.swift; path = RevieTerminal/Core/Storage/Keychain.swift; sourceTree = SOURCE_ROOT; };
+		7406BFB9EE3298CDBD69E762 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LoginView.swift; path = RevieTerminal/Features/Auth/LoginView.swift; sourceTree = SOURCE_ROOT; };
+		02EC5E4DA30C6CFF66C2B745 /* PulseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PulseView.swift; path = RevieTerminal/Features/Pulse/PulseView.swift; sourceTree = SOURCE_ROOT; };
+		169D774E570325BFC8B6EF6B /* PulseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PulseViewModel.swift; path = RevieTerminal/Features/Pulse/PulseViewModel.swift; sourceTree = SOURCE_ROOT; };
+		5245C2580D3B7CD87487D456 /* TokenCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TokenCard.swift; path = RevieTerminal/Features/Pulse/TokenCard.swift; sourceTree = SOURCE_ROOT; };
+		C30E11EE97A0772E214B3061 /* APIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = APIModels.swift; path = RevieTerminal/Models/APIModels.swift; sourceTree = SOURCE_ROOT; };
+		EE5D6F4CE199F1204B21B1E8 /* Token.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Token.swift; path = RevieTerminal/Models/Token.swift; sourceTree = SOURCE_ROOT; };
+		C23C355DAE64FD7A3702E7BE /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = RevieTerminal/Resources/Theme.swift; sourceTree = SOURCE_ROOT; };
+		AB1A44531810F64AA931039F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = RevieTerminal/Resources/Info.plist; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {
+			isa = PBXGroup;
+			children = (
+				D8DBA3F9900DD17689CA0C4D /* RevieTerminal */,
+				A8CBE22D73EBCC4E5F27B59C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A8CBE22D73EBCC4E5F27B59C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* RevieTerminal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D8DBA3F9900DD17689CA0C4D /* RevieTerminal */ = {
+			isa = PBXGroup;
+			children = (
+				062BDA148D894A6E66F584AD /* RevieTerminalApp.swift */,
+				ABE8C08201CFD9C53CD4D19B /* AuthService.swift */,
+				D63A43BD7553C2FD8FD27AEE /* APIClient.swift */,
+				E60CA50C630FED4F2358E781 /* AppConfig.swift */,
+				AC3BF848C0DDE9FF40F74180 /* DemoMode.swift */,
+				673B696ED1C9275084EA49D4 /* SSEClient.swift */,
+				EF1A0C36AABF9CE10D1C3273 /* Keychain.swift */,
+				7406BFB9EE3298CDBD69E762 /* LoginView.swift */,
+				02EC5E4DA30C6CFF66C2B745 /* PulseView.swift */,
+				169D774E570325BFC8B6EF6B /* PulseViewModel.swift */,
+				5245C2580D3B7CD87487D456 /* TokenCard.swift */,
+				C30E11EE97A0772E214B3061 /* APIModels.swift */,
+				EE5D6F4CE199F1204B21B1E8 /* Token.swift */,
+				C23C355DAE64FD7A3702E7BE /* Theme.swift */,
+				AB1A44531810F64AA931039F /* Info.plist */,
+			);
+			name = RevieTerminal;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* RevieTerminal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 767608D7BDF46FA5B8A65021 /* Build configuration list for PBXNativeTarget "RevieTerminal" */;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557 /* Sources */,
+				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
+				55B558C7EF820E6E00E5993B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RevieTerminal;
+			productName = RevieTerminal;
+			productReference = F5BF48AA40CAD7891EB709FC /* RevieTerminal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 3DC2A95B60D8CD807725F53C /* Build configuration list for PBXProject "RevieTerminal" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B731CEFC6751AAE0EC69B98;
+			productRefGroup = A8CBE22D73EBCC4E5F27B59C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* RevieTerminal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE84C8E7B13BEA749667FD0C /* RevieTerminalApp.swift in Sources */,
+				5758A06DB30C418F1270F3FD /* AuthService.swift in Sources */,
+				C4901B54DB23F20F849DB6C4 /* APIClient.swift in Sources */,
+				30FC41779E77B39EDB460274 /* AppConfig.swift in Sources */,
+				82B9F0C17407213EFB3B32E8 /* DemoMode.swift in Sources */,
+				688C4B08554BBA9A4E083478 /* SSEClient.swift in Sources */,
+				D76981583728A291E595355C /* Keychain.swift in Sources */,
+				B417E2A2C8576538F0FB812B /* LoginView.swift in Sources */,
+				30E2373EEF2BC6532310E5BA /* PulseView.swift in Sources */,
+				7C2CFA1E227952C96B5BAB2E /* PulseViewModel.swift in Sources */,
+				7D876F62409B05B52FDF39E6 /* TokenCard.swift in Sources */,
+				4B3703EBB12F38A248887E09 /* APIModels.swift in Sources */,
+				43BB46174E3311836916CC39 /* Token.swift in Sources */,
+				5708467A9A247CD46516957D /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4ED3C4B22349DD5A28B27128 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+			name = Debug;
+		};
+		293A5B816A2FADE15A3C7B02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = Release;
+		};
+		981A7673EDCC40225DDFC7BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RevieTerminal/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.revie.terminal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_PREVIEWS = YES;
+			};
+			name = Debug;
+		};
+		30F33F93A3C7974A1B5FCB33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RevieTerminal/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.revie.terminal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_PREVIEWS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3DC2A95B60D8CD807725F53C /* Build configuration list for PBXProject "RevieTerminal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4ED3C4B22349DD5A28B27128 /* Debug */,
+				293A5B816A2FADE15A3C7B02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		767608D7BDF46FA5B8A65021 /* Build configuration list for PBXNativeTarget "RevieTerminal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				981A7673EDCC40225DDFC7BF /* Debug */,
+				30F33F93A3C7974A1B5FCB33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

@@ -1,0 +1,74 @@
+name: Build iOS App
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build RevieTerminal
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app
+          xcodebuild -version
+
+      # 1) Собираем приложение специально под конкретный симулятор iPhone 16
+      - name: Build for Simulator
+        run: |
+          xcodebuild \
+            -project RevieTerminal.xcodeproj \
+            -scheme RevieTerminal \
+            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            -configuration Debug \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      # 2) Запускаем симулятор iPhone 16
+      - name: Boot simulator
+        run: |
+          DEVICE_ID=$(xcrun simctl list devices available | grep "iPhone 16 " | head -1 | grep -oE '[0-9A-F-]{36}')
+          echo "DEVICE_ID=$DEVICE_ID" >> $GITHUB_ENV
+          xcrun simctl boot "$DEVICE_ID" || true
+          sleep 15
+
+      # 3) Устанавливаем наше приложение в симулятор
+      - name: Install app
+        run: |
+          APP_PATH=$(find build -name "RevieTerminal.app" -path "*Debug-iphonesimulator*" | head -1)
+          echo "Ставим: $APP_PATH"
+          xcrun simctl install "$DEVICE_ID" "$APP_PATH"
+
+      # 4) Запускаем приложение и ждём, пока прорисуется экран
+      - name: Launch app and screenshot
+        run: |
+          xcrun simctl launch "$DEVICE_ID" com.revie.terminal || true
+          sleep 8
+          xcrun simctl io "$DEVICE_ID" screenshot screen-1-login.png
+          sleep 4
+          xcrun simctl io "$DEVICE_ID" screenshot screen-2.png
+
+      # 5) Записываем короткое видео работы (10 секунд)
+      - name: Record video
+        run: |
+          ( xcrun simctl io "$DEVICE_ID" recordVideo --codec=h264 app-video.mp4 & echo $! > rec.pid ) || true
+          sleep 10
+          kill -INT "$(cat rec.pid)" || true
+          sleep 3
+
+      # 6) Отдаём скриншоты и видео на скачивание
+      - name: Upload screenshots and video
+        uses: actions/upload-artifact@v4
+        with:
+          name: RevieTerminal-Preview
+          path: |
+            screen-1-login.png
+            screen-2.png
+            app-video.mp4
+          if-no-files-found: warn
+          retention-days: 7
